@@ -1,0 +1,3 @@
+|consumables| Specification per BOM|     |     |   |   |QTY|Total|   |
+|
+       
